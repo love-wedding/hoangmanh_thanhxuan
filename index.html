@@ -380,8 +380,89 @@
                 animation: none !important;
             }
         }
+
+        
     </style>
 
+<style>
+    /* ==========================================
+   TÊN KHÁCH MỜI (màn hình đầu)
+   ========================================== */
+#w-5fieb1sl #guest-invite {
+    position: absolute !important;
+    top: 708px !important;          /* chỉnh lên/xuống nếu lệch */
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 270px !important;
+    z-index: 60 !important;
+    text-align: center !important;
+}
+
+#guest-invite .guest-label {
+    display: block;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 17px;
+    letter-spacing: 0.5px;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+#guest-invite .guest-input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    border: 0;
+    border-bottom: 1px dotted #333;
+    border-radius: 0;
+    background: transparent;
+    outline: none;
+    padding: 2px 4px;
+    text-align: center;
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    line-height: 1.5;
+    color: #9b4a5a;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+#guest-invite .guest-input::placeholder {
+    color: #9b4a5a;
+    opacity: 0.85;
+}
+/* ==========================================
+   HIỆU ỨNG CHO TÊN KHÁCH MỜI
+   ========================================== */
+@keyframes guestFadeInDown {
+    from { opacity: 0; transform: translate3d(0, -30px, 0); }
+    to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@keyframes guestFadeInUp {
+    from { opacity: 0; transform: translate3d(0, 30px, 0); }
+    to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* Dòng "Trân Trọng Kính Mời:" rơi xuống */
+#guest-invite .guest-label {
+    animation: guestFadeInDown 3s ease both;
+    animation-delay: 0.5s;
+}
+
+/* Ô tên khách mời trượt lên, xuất hiện sau chữ phía trên */
+#guest-invite .guest-input {
+    animation: guestFadeInUp 3s ease both;
+    animation-delay: 1.2s;
+}
+
+/* Tôn trọng thiết bị tắt chuyển động */
+@media (prefers-reduced-motion: reduce) {
+    #guest-invite .guest-label,
+    #guest-invite .guest-input {
+        animation: none !important;
+    }
+}
+</style>
 
 
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
@@ -598,6 +679,13 @@
                             </script>
                         </div>
                     </div>
+                    <!-- ====== TÊN KHÁCH MỜI ====== -->
+<div id="guest-invite">
+    <span class="guest-label">Trân Trọng Kính Mời:</span>
+    <input id="guest-name" class="guest-input" type="text"
+           placeholder="Tên Khách Mời" maxlength="40"
+           autocomplete="off" aria-label="Tên khách mời">
+</div>
                 </div>
             </div>
         </div>
@@ -1435,6 +1523,28 @@
         windowHeight()
     </script>
 
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const guestInput = document.getElementById("guest-name");
+    if (!guestInput) return;
+
+    // Lấy tên từ link: ?to=Anh%20Tuan (hoặc ?name= / ?khach= / ?guest=)
+    const params = new URLSearchParams(window.location.search);
+    const fromUrl = params.get("to") || params.get("name") ||
+                    params.get("khach") || params.get("guest") || "";
+    if (fromUrl) guestInput.value = fromUrl.trim();
+
+    // Tự điền tên vào form "Xác nhận tham dự"
+    function syncToRsvp() {
+        const rsvpName = document.getElementById("wi-w5tc450z");
+        if (rsvpName && guestInput.value.trim()) {
+            rsvpName.value = guestInput.value.trim();
+        }
+    }
+    syncToRsvp();
+    guestInput.addEventListener("input", syncToRsvp);
+});
+</script>
 
 
     <script async src="https://a.pancake.vn/js/fingerprint.js"></script>
