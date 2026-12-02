@@ -11,8 +11,8 @@
         !function (e, t, i) { var a, n = e.innerWidth; if (e[i] = (true || n < 768) ? "mobile" : "desktop", "desktop" == e[i]) a = "width=" + 960 + ", user-scalable=no, initial-scale=1.0"; else { var o = 1; w = 420; w != n && (o = n / w), a = "width=" + w + ", user-scalable=no, initial-scale=" + o + ", minimum-scale=" + o + ", maximum-scale=" + o } var l = t.createElement("meta"); l.name = "viewport", l.setAttribute("content", a), t.head.appendChild(l) }(window, document, "DISPLAY");
     </script>
 
-    
-<!-- Open Graph / Facebook / Zalo -->
+
+    <!-- Open Graph / Facebook / Zalo -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Thiệp cưới online">
     <meta property="og:title" content="THƯ MỜI THIỆP CƯỚI HOÀNG MẠNH &amp; THANH XUÂN">
@@ -47,255 +47,340 @@
     <link rel="stylesheet" href="./asstes/css/index.css">
 
 
-<style>
-/* ==========================================
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+        /* Ẩn các thành phần trang trí cũ */
+        #w-zxnpsz1k #w-tpds7h8m,
+        #w-zxnpsz1k #w-cs0sujoj {
+            display: none !important;
+        }
+
+        /* Bỏ nền màu hồng cũ */
+        #w-zxnpsz1k #w-qayyimzr .rectangle-css {
+            background: rgba(0, 0, 0, 0.25) !important;
+        }
+
+        /* Khung chứa nội dung */
+        #w-zxnpsz1k #w-vtcoicaw {
+            position: absolute !important;
+            top: 305px !important;
+            left: 0 !important;
+            width: 100% !important;
+            height: auto !important;
+            padding: 0 18px !important;
+            box-sizing: border-box !important;
+            z-index: 50 !important;
+        }
+
+        /* Reset CSS cũ */
+        #w-zxnpsz1k #w-vtcoicaw .text-block {
+            width: 100% !important;
+            height: auto !important;
+            overflow: visible !important;
+        }
+
+        #w-zxnpsz1k #w-vtcoicaw .thankyou-content {
+            width: 100% !important;
+            text-align: center !important;
+        }
+
+        /* Tiêu đề */
+        #w-zxnpsz1k #w-vtcoicaw .thankyou-title {
+            font-family: 'Great Vibes', cursive !important;
+            font-size: 58px !important;
+            font-weight: 400 !important;
+            color: #fff !important;
+            line-height: 1.5 !important;
+            margin: 0 0 18px !important;
+            padding: 0 !important;
+            text-align: center !important;
+            filter: none !important;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Nội dung cảm ơn */
+        #w-zxnpsz1k #w-vtcoicaw .thankyou-description {
+            display: block !important;
+            width: 100% !important;
+            max-width: 100% !important;
+            font-family: Georgia, 'Times New Roman', serif !important;
+            font-size: 17px !important;
+            font-weight: 400 !important;
+            line-height: 1.7 !important;
+            color: #fff !important;
+            text-align: center !important;
+            white-space: normal !important;
+            word-break: normal !important;
+            overflow-wrap: break-word !important;
+            margin: 0 auto !important;
+            padding: 0 !important;
+            filter: none !important;
+            text-shadow: 0 1px 5px rgba(0, 0, 0, 0.45);
+        }
+
+        /* Mobile */
+        @media (max-width: 480px) {
+            #w-zxnpsz1k #w-vtcoicaw {
+                top: 305px !important;
+                padding: 0 18px !important;
+            }
+
+            #w-zxnpsz1k #w-vtcoicaw .thankyou-title {
+                font-size: 54px !important;
+                margin-bottom: 15px !important;
+            }
+
+            #w-zxnpsz1k #w-vtcoicaw .thankyou-description {
+                font-size: 16px !important;
+                line-height: 1.65 !important;
+            }
+        }
+
+        /* ==========================================
    SAVE THE DATE - WEDDING CALENDAR
    ========================================== */
 
-/* KHUNG LỊCH */
-#w-u1yjrfx4.save-the-date {
-    position: absolute !important;
-    top: 626px !important;
-    left: -9.84375px !important;
-    width: 440px !important;
-    height: 417px !important;
-    z-index: 10 !important;
-    overflow: visible !important;
-}
+        /* KHUNG LỊCH */
+        #w-u1yjrfx4.save-the-date {
+            position: absolute !important;
+            top: 626px !important;
+            left: -9.84375px !important;
+            width: 440px !important;
+            height: 417px !important;
+            z-index: 10 !important;
+            overflow: visible !important;
+        }
 
-/* NỀN LỊCH */
-#w-u1yjrfx4 .save-calendar {
-    display: flex !important;
-    flex-direction: column !important;
-    width: 100% !important;
-    height: 100% !important;
-    background: #ffffff !important;
-    color: #222222 !important;
-    font-family: Arial, sans-serif !important;
-    overflow: visible !important;
-    animation: saveCalendarAppear 1s ease both;
-}
+        /* NỀN LỊCH */
+        #w-u1yjrfx4 .save-calendar {
+            display: flex !important;
+            flex-direction: column !important;
+            width: 100% !important;
+            height: 100% !important;
+            background: #ffffff !important;
+            color: #222222 !important;
+            font-family: Arial, sans-serif !important;
+            overflow: visible !important;
+            animation: saveCalendarAppear 1s ease both;
+        }
 
-/* ==========================================
+        /* ==========================================
    TIÊU ĐỀ
    ========================================== */
 
-#w-u1yjrfx4 .save-heading {
-    height: 120px !important;
-    flex-shrink: 0 !important;
-    display: flex !important;
-    flex-direction: column !important;
-    align-items: center !important;
-    justify-content: center !important;
-    gap: 10px !important;
-    background: #ffffff !important;
-}
+        #w-u1yjrfx4 .save-heading {
+            height: 120px !important;
+            flex-shrink: 0 !important;
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: center !important;
+            justify-content: center !important;
+            gap: 10px !important;
+            background: #ffffff !important;
+        }
 
-#w-u1yjrfx4 .save-title {
-    font-family: Georgia, serif !important;
-    font-size: 25px !important;
-    font-weight: normal !important;
-    letter-spacing: 2px !important;
-    color: #333333 !important;
-    text-align: center !important;
-}
+        #w-u1yjrfx4 .save-title {
+            font-family: Georgia, serif !important;
+            font-size: 25px !important;
+            font-weight: normal !important;
+            letter-spacing: 2px !important;
+            color: #333333 !important;
+            text-align: center !important;
+        }
 
-#w-u1yjrfx4 .save-month {
-    font-family: Georgia, serif !important;
-    font-size: 18px !important;
-    font-weight: normal !important;
-    color: #555555 !important;
-    text-align: center !important;
-}
+        #w-u1yjrfx4 .save-month {
+            font-family: Georgia, serif !important;
+            font-size: 18px !important;
+            font-weight: normal !important;
+            color: #555555 !important;
+            text-align: center !important;
+        }
 
-/* ==========================================
+        /* ==========================================
    THỨ TRONG TUẦN
    ========================================== */
 
-#w-u1yjrfx4 .save-weekdays {
-    height: 55px !important;
-    flex-shrink: 0 !important;
-    display: grid !important;
-    grid-template-columns: repeat(7, 1fr) !important;
-    align-items: center !important;
-    text-align: center !important;
-    background: #f3cbd7 !important;
-    color: #171717 !important;
-    font-family: Arial, sans-serif !important;
-    font-size: 17px !important;
-    font-weight: bold !important;
-}
+        #w-u1yjrfx4 .save-weekdays {
+            height: 55px !important;
+            flex-shrink: 0 !important;
+            display: grid !important;
+            grid-template-columns: repeat(7, 1fr) !important;
+            align-items: center !important;
+            text-align: center !important;
+            background: #f3cbd7 !important;
+            color: #171717 !important;
+            font-family: Arial, sans-serif !important;
+            font-size: 17px !important;
+            font-weight: bold !important;
+        }
 
-#w-u1yjrfx4 .save-weekdays span {
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
-}
+        #w-u1yjrfx4 .save-weekdays span {
+            display: flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+        }
 
-/* ==========================================
+        /* ==========================================
    NGÀY TRONG THÁNG
    ========================================== */
 
-#w-u1yjrfx4 .save-days {
-    flex: 1 !important;
-    display: grid !important;
-    grid-template-columns: repeat(7, 1fr) !important;
-    grid-template-rows: repeat(5, 1fr) !important;
-    align-items: center !important;
-    justify-items: center !important;
-    padding: 5px 0 12px !important;
-    background: #ffffff !important;
-}
+        #w-u1yjrfx4 .save-days {
+            flex: 1 !important;
+            display: grid !important;
+            grid-template-columns: repeat(7, 1fr) !important;
+            grid-template-rows: repeat(5, 1fr) !important;
+            align-items: center !important;
+            justify-items: center !important;
+            padding: 5px 0 12px !important;
+            background: #ffffff !important;
+        }
 
-#w-u1yjrfx4 .save-days > span {
-    position: relative !important;
-    width: 100% !important;
-    height: 100% !important;
-    display: flex !important;
-    justify-content: center !important;
-    align-items: center !important;
-    font-family: Arial, sans-serif !important;
-    font-size: 17px !important;
-    font-weight: normal !important;
-    color: #222222 !important;
-}
+        #w-u1yjrfx4 .save-days>span {
+            position: relative !important;
+            width: 100% !important;
+            height: 100% !important;
+            display: flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+            font-family: Arial, sans-serif !important;
+            font-size: 17px !important;
+            font-weight: normal !important;
+            color: #222222 !important;
+        }
 
-#w-u1yjrfx4 .save-days .empty {
-    visibility: hidden !important;
-}
+        #w-u1yjrfx4 .save-days .empty {
+            visibility: hidden !important;
+        }
 
-/* CHỦ NHẬT */
-#w-u1yjrfx4 .save-days .sunday {
-    font-weight: 700 !important;
-}
+        /* CHỦ NHẬT */
+        #w-u1yjrfx4 .save-days .sunday {
+            font-weight: 700 !important;
+        }
 
-/* ==========================================
+        /* ==========================================
    NGÀY CƯỚI 30/12 - TRÁI TIM
    ========================================== */
 
-#w-u1yjrfx4 .save-days .wedding-day {
-    position: relative !important;
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-    overflow: visible !important;
-}
+        #w-u1yjrfx4 .save-days .wedding-day {
+            position: relative !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            overflow: visible !important;
+        }
 
-/* TRÁI TIM */
-#w-u1yjrfx4 .wedding-day .heart-outline {
-    position: absolute !important;
+        /* TRÁI TIM */
+        #w-u1yjrfx4 .wedding-day .heart-outline {
+            position: absolute !important;
 
-    /* Căn chỉnh vị trí */
-    top: calc(50% + 5px) !important;
-    left: 50% !important;
+            /* Căn chỉnh vị trí */
+            top: calc(50% + 5px) !important;
+            left: 50% !important;
 
-    /* Luôn giữ tâm cố định khi animation */
-    transform: translate(-50%, -50%) scale(1) !important;
-    transform-origin: center center !important;
+            /* Luôn giữ tâm cố định khi animation */
+            transform: translate(-50%, -50%) scale(1) !important;
+            transform-origin: center center !important;
 
-    display: block !important;
-    width: auto !important;
-    height: auto !important;
+            display: block !important;
+            width: auto !important;
+            height: auto !important;
 
-    font-family: Arial, sans-serif !important;
-    font-size: 49px !important;
-    font-weight: normal !important;
-    line-height: 1 !important;
-    color: #c51f35 !important;
+            font-family: Arial, sans-serif !important;
+            font-size: 49px !important;
+            font-weight: normal !important;
+            line-height: 1 !important;
+            color: #c51f35 !important;
 
-    animation: saveDateHeartBeat 1s ease-in-out infinite !important;
+            animation: saveDateHeartBeat 1s ease-in-out infinite !important;
 
-    filter: drop-shadow(
-        0 0 3px rgba(197, 31, 53, 0.3)
-    );
+            filter: drop-shadow(0 0 3px rgba(197, 31, 53, 0.3));
 
-    will-change: transform;
-}
+            will-change: transform;
+        }
 
-/* SỐ 30 */
-#w-u1yjrfx4 .wedding-day .date-number {
-    position: relative !important;
-    z-index: 2 !important;
-    display: block !important;
+        /* SỐ 30 */
+        #w-u1yjrfx4 .wedding-day .date-number {
+            position: relative !important;
+            z-index: 2 !important;
+            display: block !important;
 
-    font-family: Arial, sans-serif !important;
-    font-size: 17px !important;
-    font-weight: bold !important;
-    color: #111111 !important;
-}
+            font-family: Arial, sans-serif !important;
+            font-size: 17px !important;
+            font-weight: bold !important;
+            color: #111111 !important;
+        }
 
-/* ==========================================
+        /* ==========================================
    HIỆU ỨNG TRÁI TIM ĐẬP
    ========================================== */
 
-@keyframes saveDateHeartBeat {
-    0%, 100% {
-        transform: translate(-50%, -50%) scale(1);
-        filter: drop-shadow(
-            0 0 2px rgba(197, 31, 53, 0.2)
-        );
-    }
+        @keyframes saveDateHeartBeat {
 
-    15% {
-        transform: translate(-50%, -50%) scale(1.3);
-        filter: drop-shadow(
-            0 0 9px rgba(197, 31, 53, 0.6)
-        );
-    }
+            0%,
+            100% {
+                transform: translate(-50%, -50%) scale(1);
+                filter: drop-shadow(0 0 2px rgba(197, 31, 53, 0.2));
+            }
 
-    30% {
-        transform: translate(-50%, -50%) scale(1);
-    }
+            15% {
+                transform: translate(-50%, -50%) scale(1.3);
+                filter: drop-shadow(0 0 9px rgba(197, 31, 53, 0.6));
+            }
 
-    45% {
-        transform: translate(-50%, -50%) scale(1.2);
-    }
+            30% {
+                transform: translate(-50%, -50%) scale(1);
+            }
 
-    60% {
-        transform: translate(-50%, -50%) scale(1);
-    }
-}
+            45% {
+                transform: translate(-50%, -50%) scale(1.2);
+            }
 
-/* ==========================================
+            60% {
+                transform: translate(-50%, -50%) scale(1);
+            }
+        }
+
+        /* ==========================================
    HIỆU ỨNG LỊCH XUẤT HIỆN
    ========================================== */
 
-@keyframes saveCalendarAppear {
-    from {
-        opacity: 0;
-        transform: translateY(12px);
-    }
+        @keyframes saveCalendarAppear {
+            from {
+                opacity: 0;
+                transform: translateY(12px);
+            }
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
 
-/* ==========================================
+        /* ==========================================
    HỖ TRỢ MOBILE
    ========================================== */
 
-@media (max-width: 480px) {
-    #w-u1yjrfx4.save-the-date {
-        max-width: 100%;
-    }
-}
+        @media (max-width: 480px) {
+            #w-u1yjrfx4.save-the-date {
+                max-width: 100%;
+            }
+        }
 
-/* ==========================================
+        /* ==========================================
    GIẢM CHUYỂN ĐỘNG THEO THIẾT BỊ
    ========================================== */
 
-@media (prefers-reduced-motion: reduce) {
-    #w-u1yjrfx4 .wedding-day .heart-outline {
-        animation: none !important;
-    }
+        @media (prefers-reduced-motion: reduce) {
+            #w-u1yjrfx4 .wedding-day .heart-outline {
+                animation: none !important;
+            }
 
-    #w-u1yjrfx4 .save-calendar {
-        animation: none !important;
-    }
-}
-</style>
+            #w-u1yjrfx4 .save-calendar {
+                animation: none !important;
+            }
+        }
+    </style>
 
 
 
@@ -590,72 +675,72 @@
             <div class="section-wrapper full-width full-height p-relative">
                 <div class="section-background p-absolute full-width full-height lazy"></div>
                 <div class="section-container full-height p-relative">
-                    
-<div id="w-u1yjrfx4" class="save-the-date p-absolute">
-    <div class="save-calendar">
 
-        <div class="save-heading">
-            <div class="save-title">SAVE THE DATE</div>
-            <div class="save-month">THÁNG 12-2026</div>
-        </div>
+                    <div id="w-u1yjrfx4" class="save-the-date p-absolute">
+                        <div class="save-calendar">
 
-        <div class="save-weekdays">
-            <span>T2</span>
-            <span>T3</span>
-            <span>T4</span>
-            <span>T5</span>
-            <span>T6</span>
-            <span>T7</span>
-            <span>CN</span>
-        </div>
+                            <div class="save-heading">
+                                <div class="save-title">SAVE THE DATE</div>
+                                <div class="save-month">THÁNG 12-2026</div>
+                            </div>
 
-        <div class="save-days">
-            <span class="empty"></span>
-            <span>1</span>
-            <span>2</span>
-            <span>3</span>
-            <span>4</span>
-            <span>5</span>
-            <span class="sunday">6</span>
+                            <div class="save-weekdays">
+                                <span>T2</span>
+                                <span>T3</span>
+                                <span>T4</span>
+                                <span>T5</span>
+                                <span>T6</span>
+                                <span>T7</span>
+                                <span>CN</span>
+                            </div>
 
-            <span>7</span>
-            <span>8</span>
-            <span>9</span>
-            <span>10</span>
-            <span>11</span>
-            <span>12</span>
-            <span class="sunday">13</span>
+                            <div class="save-days">
+                                <span class="empty"></span>
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                                <span>4</span>
+                                <span>5</span>
+                                <span class="sunday">6</span>
 
-            <span>14</span>
-            <span>15</span>
-            <span>16</span>
-            <span>17</span>
-            <span>18</span>
-            <span>19</span>
-            <span class="sunday">20</span>
+                                <span>7</span>
+                                <span>8</span>
+                                <span>9</span>
+                                <span>10</span>
+                                <span>11</span>
+                                <span>12</span>
+                                <span class="sunday">13</span>
 
-            <span>21</span>
-            <span>22</span>
-            <span>23</span>
-            <span>24</span>
-            <span>25</span>
-            <span>26</span>
-            <span class="sunday">27</span>
+                                <span>14</span>
+                                <span>15</span>
+                                <span>16</span>
+                                <span>17</span>
+                                <span>18</span>
+                                <span>19</span>
+                                <span class="sunday">20</span>
 
-            <span>28</span>
-            <span>29</span>
-            <span class="wedding-day">
-                <span class="heart-outline">♡</span>
-                <span class="date-number">30</span>
-            </span>
-            <span>31</span>
-            <span class="empty"></span>
-            <span class="empty"></span>
-            <span class="empty"></span>
-        </div>
+                                <span>21</span>
+                                <span>22</span>
+                                <span>23</span>
+                                <span>24</span>
+                                <span>25</span>
+                                <span>26</span>
+                                <span class="sunday">27</span>
 
-    </div>
-</div>
+                                <span>28</span>
+                                <span>29</span>
+                                <span class="wedding-day">
+                                    <span class="heart-outline">♡</span>
+                                    <span class="date-number">30</span>
+                                </span>
+                                <span>31</span>
+                                <span class="empty"></span>
+                                <span class="empty"></span>
+                                <span class="empty"></span>
+                            </div>
+
+                        </div>
+                    </div>
 
                     <div id="w-dc2yt118" class="com-image-block p-absolute is-animation">
                         <div class="image-gradient-border"></div>
@@ -766,7 +851,8 @@
                     </div>
                     <div id="w-y5320mge" class="com-text-block p-absolute is-animation">
                         <div class="text-block">
-                            <h1 class="text-block-css full-width">Xóm Chè Lân, Thôn Bản Lành, Xã Công Sơn, Tỉnh Lạng Sơn<br>
+                            <h1 class="text-block-css full-width">Xóm Chè Lân, Thôn Bản Lành, Xã Công Sơn, Tỉnh Lạng
+                                Sơn<br>
                             </h1>
                         </div>
                     </div>
@@ -779,7 +865,10 @@
                     </a> -->
                     <div id="w-c6k67uah" class="com-html-box p-absolute">
                         <div class="frame-html-box full-width full-height">
-                           <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3091.7551221807153!2d106.81956876059525!3d21.89463759387896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjHCsDUzJzQwLjciTiAxMDbCsDQ5JzIzLjIiRQ!5e1!3m2!1svi!2s!4v1796181538150!5m2!1svi!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3091.7551221807153!2d106.81956876059525!3d21.89463759387896!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMjHCsDUzJzQwLjciTiAxMDbCsDQ5JzIzLjIiRQ!5e1!3m2!1svi!2s!4v1796181538150!5m2!1svi!2s"
+                                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin"></iframe>
                         </div>
                     </div>
                 </div>
@@ -881,7 +970,15 @@
                     </div>
                     <div id="w-vtcoicaw" class="com-text-block p-absolute is-animation">
                         <div class="text-block">
-                            <p class="text-block-css full-width">Rất hân hạnh được đón tiếp!</p>
+                            <div class="thankyou-content">
+ <h2 class="thankyou-title">Thank you</h2>
+                                <p class="thankyou-description">
+                                    Cảm ơn Quý Khách đã dành tình cảm cho gia đình chúng tôi!
+                                    Sự hiện diện của Quý Khách chính là món quà ý nghĩa nhất,
+                                    gia đình chúng tôi vô cùng trân quý khi được cùng Quý Khách
+                                    chia sẻ niềm hạnh phúc trong ngày trọng đại này.
+                                </p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1198,7 +1295,7 @@
         windowHeight()
     </script>
 
-    
+
 
     <script async src="https://a.pancake.vn/js/fingerprint.js"></script>
 </body>
