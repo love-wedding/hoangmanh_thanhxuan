@@ -5937,6 +5937,34 @@
             transform: rotate(0deg) perspective(1000px);
         }
 
+        #w-guest-invite {
+            top: 608px;
+            left: 0px;
+            width: 420px;
+            text-align: center;
+            pointer-events: none;
+        }
+
+        #w-guest-invite .guest-invite-label {
+            color: rgba(123, 147, 171, 1.000);
+            font-family: 'ebgaramond-regular.ttf', sans-serif;
+            font-size: 15px;
+            line-height: 1.4;
+            margin-bottom: 6px;
+        }
+
+        #w-guest-invite .guest-invite-name {
+            display: inline-block;
+            min-width: 240px;
+            max-width: 360px;
+            padding: 2px 16px 4px;
+            color: rgba(123, 147, 171, 1.000);
+            font-family: 'MTD-Great-Vibes.otf', sans-serif;
+            font-size: 28px;
+            line-height: 1.3;
+            border-bottom: 1.5px dotted rgba(123, 147, 171, 0.9);
+        }
+
         #w-obsstppl {
             top: 234px;
             left: 45px;
@@ -12636,6 +12664,34 @@
             transform: rotate(0deg) perspective(1000px);
         }
 
+        #w-guest-invite {
+            top: 608px;
+            left: 0px;
+            width: 420px;
+            text-align: center;
+            pointer-events: none;
+        }
+
+        #w-guest-invite .guest-invite-label {
+            color: rgba(123, 147, 171, 1.000);
+            font-family: 'ebgaramond-regular.ttf', sans-serif;
+            font-size: 15px;
+            line-height: 1.4;
+            margin-bottom: 6px;
+        }
+
+        #w-guest-invite .guest-invite-name {
+            display: inline-block;
+            min-width: 240px;
+            max-width: 360px;
+            padding: 2px 16px 4px;
+            color: rgba(123, 147, 171, 1.000);
+            font-family: 'MTD-Great-Vibes.otf', sans-serif;
+            font-size: 28px;
+            line-height: 1.3;
+            border-bottom: 1.5px dotted rgba(123, 147, 171, 0.9);
+        }
+
         #w-obsstppl {
             top: 234px;
             left: 45px;
@@ -15045,29 +15101,6 @@
                                     </div>
                                 </div>
                             </div>
-                            <div id="w-lvv81n74" class="com-image-block p-absolute">
-                                <div class="full-width full-height">
-                                    <div
-                                        class="image-block-css p-relative full-width full-height full-mask-size mask-position">
-                                        <div class="image-background p-absolute lazy" role="img" aria-label=""></div>
-                                        <div class="image-gradient-border"></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div id="w-f7topd61" class="com-image-block p-absolute">
-                                <div class="full-width full-height">
-                                    <div
-                                        class="image-block-css p-relative full-width full-height full-mask-size mask-position">
-                                        <div class="image-background p-absolute lazy" role="img" aria-label=""></div>
-                                        <div class="image-gradient-border"></div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div id="w-69c5a1sy" class="com-image-block p-absolute">
-                                <div class="full-width full-height">
-                                    <div
-                                        class="image-block-css p-relative full-width full-height full-mask-size mask-position">
-                                        <div class="image-background p-absolute lazy" role="img" aria-label=""></div>
                                         <div class="image-gradient-border"></div>
                                     </div>
                                 </div>
@@ -15980,6 +16013,10 @@
                         </div>
                     </div>
                 </div>
+                <div id="w-guest-invite" class="p-absolute">
+                    <div class="guest-invite-label">Trân Trọng Kính Mời:</div>
+                    <div id="guest-name-display" class="guest-invite-name">Tên Khách Mời</div>
+                </div>
                 <div id="w-obsstppl" class="p-absolute is-animation group-auto-scroll sroll-size">
                     <div class="group-container">
                         <div id="w-j3m1otsb" class="com-image-block p-absolute">
@@ -16743,6 +16780,18 @@
             .then(r => r.json())
             .then(data => changeMultipleBlock(data))
             .catch(err => console.error(err));
+    </script>
+    <script>
+        (function () {
+            var params = new URLSearchParams(window.location.search);
+            var guest = params.get("guest");
+            if (guest && guest.trim()) {
+                var el = document.getElementById("guest-name-display");
+                if (el) {
+                    el.textContent = guest.trim();
+                }
+            }
+        })();
     </script>
 </body>
 
